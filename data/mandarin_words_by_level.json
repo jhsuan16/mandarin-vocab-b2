@@ -1,0 +1,1466 @@
+{
+  "當代中文B2-L1": [
+    {
+      "hanzi": "走",
+      "pinyin": "zǒu",
+      "type": "vocabulary",
+      "meaning": "to get to"
+    },
+    {
+      "hanzi": "路人",
+      "pinyin": "lùrén",
+      "type": "vocabulary",
+      "meaning": "someone; lit. a person on the street"
+    },
+    {
+      "hanzi": "幫忙",
+      "pinyin": "bāngmáng",
+      "type": "vocabulary",
+      "meaning": "to help"
+    },
+    {
+      "hanzi": "迷路",
+      "pinyin": "mílù",
+      "type": "vocabulary",
+      "meaning": "to be lost, to have lost directions"
+    },
+    {
+      "hanzi": "下",
+      "pinyin": "xià",
+      "type": "vocabulary",
+      "meaning": "next"
+    },
+    {
+      "hanzi": "路口",
+      "pinyin": "lùkǒu",
+      "type": "vocabulary",
+      "meaning": "intersection"
+    },
+    {
+      "hanzi": "段",
+      "pinyin": "duàn",
+      "type": "vocabulary",
+      "meaning": "section"
+    },
+    {
+      "hanzi": "過",
+      "pinyin": "guò",
+      "type": "vocabulary",
+      "meaning": "to go past, to cross"
+    },
+    {
+      "hanzi": "第",
+      "pinyin": "dì",
+      "type": "vocabulary",
+      "meaning": "used to indicate ordinal numbers"
+    },
+    {
+      "hanzi": "紅綠燈",
+      "pinyin": "hónglǜdēng",
+      "type": "vocabulary",
+      "meaning": "traffic light"
+    },
+    {
+      "hanzi": "告訴",
+      "pinyin": "gàosù",
+      "type": "vocabulary",
+      "meaning": "to tell"
+    },
+    {
+      "hanzi": "提款機",
+      "pinyin": "tíkuǎnjī",
+      "type": "vocabulary",
+      "meaning": "ATM machine"
+    },
+    {
+      "hanzi": "超商",
+      "pinyin": "chāoshāng",
+      "type": "vocabulary",
+      "meaning": "convenience store"
+    },
+    {
+      "hanzi": "應該",
+      "pinyin": "yīnggāi",
+      "type": "vocabulary",
+      "meaning": "should; ought to"
+    },
+    {
+      "hanzi": "郵局",
+      "pinyin": "yóujú",
+      "type": "vocabulary",
+      "meaning": "post office"
+    },
+    {
+      "hanzi": "提",
+      "pinyin": "tí",
+      "type": "vocabulary",
+      "meaning": "to withdraw (money)"
+    },
+    {
+      "hanzi": "那邊",
+      "pinyin": "nàbiān",
+      "type": "vocabulary",
+      "meaning": "over there, yonder"
+    },
+    {
+      "hanzi": "下載",
+      "pinyin": "xiàzài",
+      "type": "vocabulary",
+      "meaning": "to download"
+    },
+    {
+      "hanzi": "地圖",
+      "pinyin": "dìtú",
+      "type": "vocabulary",
+      "meaning": "map"
+    },
+    {
+      "hanzi": "好用",
+      "pinyin": "hǎoyòng",
+      "type": "vocabulary",
+      "meaning": "easy to use, handy"
+    },
+    {
+      "hanzi": "著",
+      "pinyin": "zhe",
+      "type": "vocabulary",
+      "meaning": "a particle indicating progression or continuation of action"
+    },
+    {
+      "hanzi": "日用品",
+      "pinyin": "rìyòngpǐn",
+      "type": "vocabulary",
+      "meaning": "articles of daily use"
+    },
+    {
+      "hanzi": "經過",
+      "pinyin": "jīngguò",
+      "type": "vocabulary",
+      "meaning": "to go past"
+    },
+    {
+      "hanzi": "巷子",
+      "pinyin": "xiàngzi",
+      "type": "vocabulary",
+      "meaning": "alley"
+    },
+    {
+      "hanzi": "餓",
+      "pinyin": "è",
+      "type": "vocabulary",
+      "meaning": "hungry"
+    },
+    {
+      "hanzi": "一邊",
+      "pinyin": "yìbiān",
+      "type": "vocabulary",
+      "meaning": "indicates doing two things simultaneously, as, while"
+    },
+    {
+      "hanzi": "發現",
+      "pinyin": "fāxiàn",
+      "type": "vocabulary",
+      "meaning": "to discover"
+    },
+    {
+      "hanzi": "離",
+      "pinyin": "lí",
+      "type": "vocabulary",
+      "meaning": "(away) from"
+    },
+    {
+      "hanzi": "背包",
+      "pinyin": "bēibāo",
+      "type": "vocabulary",
+      "meaning": "backpack"
+    },
+    {
+      "hanzi": "正好",
+      "pinyin": "zhènghǎo",
+      "type": "vocabulary",
+      "meaning": "just, happen to"
+    },
+    {
+      "hanzi": "最後",
+      "pinyin": "zuìhòu",
+      "type": "vocabulary",
+      "meaning": "in the end, finally"
+    },
+    {
+      "hanzi": "枝",
+      "pinyin": "zhī",
+      "type": "vocabulary",
+      "meaning": "measure word for pens"
+    },
+    {
+      "hanzi": "筆",
+      "pinyin": "bǐ",
+      "type": "vocabulary",
+      "meaning": "pen"
+    },
+    {
+      "hanzi": "本",
+      "pinyin": "běn",
+      "type": "vocabulary",
+      "meaning": "measure word for books"
+    },
+    {
+      "hanzi": "本子",
+      "pinyin": "běnzi",
+      "type": "vocabulary",
+      "meaning": "notebook"
+    },
+    {
+      "hanzi": "往前",
+      "pinyin": "wǎngqián",
+      "type": "chunk",
+      "meaning": "forward, ahead"
+    },
+    {
+      "hanzi": "右轉",
+      "pinyin": "yòuzhuǎn",
+      "type": "chunk",
+      "meaning": "to turn right"
+    },
+    {
+      "hanzi": "左轉",
+      "pinyin": "zuǒzhuǎn",
+      "type": "chunk",
+      "meaning": "to turn left"
+    },
+    {
+      "hanzi": "聽起來",
+      "pinyin": "tīngqǐlái",
+      "type": "chunk",
+      "meaning": "to sound, sound like"
+    },
+    {
+      "hanzi": "看見",
+      "pinyin": "kànjiàn",
+      "type": "chunk",
+      "meaning": "to see, to have seen"
+    },
+    {
+      "hanzi": "麵店",
+      "pinyin": "miàndiàn",
+      "type": "chunk",
+      "meaning": "noodle shop"
+    }
+  ],
+  "當代中文B2-L2": [
+    {
+      "hanzi": "還是",
+      "pinyin": "háishì",
+      "type": "vocabulary",
+      "meaning": "should probably, alternatively, had better"
+    },
+    {
+      "hanzi": "早",
+      "pinyin": "zǎo",
+      "type": "vocabulary",
+      "meaning": "Good morning"
+    },
+    {
+      "hanzi": "約",
+      "pinyin": "yuē",
+      "type": "vocabulary",
+      "meaning": "to invite someone to do something at a specific time"
+    },
+    {
+      "hanzi": "對面",
+      "pinyin": "duìmiàn",
+      "type": "vocabulary",
+      "meaning": "on the other side of (something), opposite"
+    },
+    {
+      "hanzi": "直接",
+      "pinyin": "zhíjiē",
+      "type": "vocabulary",
+      "meaning": "directly"
+    },
+    {
+      "hanzi": "不必",
+      "pinyin": "búbì",
+      "type": "vocabulary",
+      "meaning": "no need to, not necessary to"
+    },
+    {
+      "hanzi": "換",
+      "pinyin": "huàn",
+      "type": "vocabulary",
+      "meaning": "to transfer (transportation)"
+    },
+    {
+      "hanzi": "車站",
+      "pinyin": "chēzhàn",
+      "type": "vocabulary",
+      "meaning": "bus station, train station"
+    },
+    {
+      "hanzi": "麻煩",
+      "pinyin": "máfán",
+      "type": "vocabulary",
+      "meaning": "troublesome"
+    },
+    {
+      "hanzi": "趕快",
+      "pinyin": "gǎnkuài",
+      "type": "vocabulary",
+      "meaning": "right away; quickly (indicating urgency)"
+    },
+    {
+      "hanzi": "走",
+      "pinyin": "zǒu",
+      "type": "vocabulary",
+      "meaning": "to leave, to bid farewell"
+    },
+    {
+      "hanzi": "班次",
+      "pinyin": "bāncì",
+      "type": "vocabulary",
+      "meaning": "number of scheduled runs (of trains, flights, boats, buses)"
+    },
+    {
+      "hanzi": "禮拜",
+      "pinyin": "lǐbài",
+      "type": "vocabulary",
+      "meaning": "week"
+    },
+    {
+      "hanzi": "見",
+      "pinyin": "jiàn",
+      "type": "vocabulary",
+      "meaning": "to see"
+    },
+    {
+      "hanzi": "飛機",
+      "pinyin": "fēijī",
+      "type": "vocabulary",
+      "meaning": "airplane"
+    },
+    {
+      "hanzi": "轉機",
+      "pinyin": "zhuǎnjī",
+      "type": "vocabulary",
+      "meaning": "to transfer (flights)"
+    },
+    {
+      "hanzi": "機場",
+      "pinyin": "jīchǎng",
+      "type": "vocabulary",
+      "meaning": "airport"
+    },
+    {
+      "hanzi": "巴士",
+      "pinyin": "bāshì",
+      "type": "vocabulary",
+      "meaning": "bus"
+    },
+    {
+      "hanzi": "市區",
+      "pinyin": "shìqū",
+      "type": "vocabulary",
+      "meaning": "downtown"
+    },
+    {
+      "hanzi": "下",
+      "pinyin": "xià",
+      "type": "vocabulary",
+      "meaning": "to get off, alight, disembark"
+    },
+    {
+      "hanzi": "交通",
+      "pinyin": "jiāotōng",
+      "type": "vocabulary",
+      "meaning": "transportation"
+    },
+    {
+      "hanzi": "便利",
+      "pinyin": "biànlì",
+      "type": "vocabulary",
+      "meaning": "convenient, handy"
+    },
+    {
+      "hanzi": "到處",
+      "pinyin": "dàochù",
+      "type": "vocabulary",
+      "meaning": "everywhere"
+    },
+    {
+      "hanzi": "路線",
+      "pinyin": "lùxiàn",
+      "type": "vocabulary",
+      "meaning": "route"
+    },
+    {
+      "hanzi": "複雜",
+      "pinyin": "fùzá",
+      "type": "vocabulary",
+      "meaning": "complicated"
+    },
+    {
+      "hanzi": "輕鬆",
+      "pinyin": "qīngsōng",
+      "type": "vocabulary",
+      "meaning": "with ease"
+    },
+    {
+      "hanzi": "東部",
+      "pinyin": "dōngbù",
+      "type": "vocabulary",
+      "meaning": "eastern part"
+    },
+    {
+      "hanzi": "海邊",
+      "pinyin": "hǎibiān",
+      "type": "vocabulary",
+      "meaning": "seaside"
+    },
+    {
+      "hanzi": "島",
+      "pinyin": "dǎo",
+      "type": "vocabulary",
+      "meaning": "island"
+    },
+    {
+      "hanzi": "搭",
+      "pinyin": "dā",
+      "type": "vocabulary",
+      "meaning": "to take (bus, boat, plane, taxi, etc.)"
+    },
+    {
+      "hanzi": "船",
+      "pinyin": "chuán",
+      "type": "vocabulary",
+      "meaning": "boat, ship"
+    },
+    {
+      "hanzi": "地",
+      "pinyin": "de",
+      "type": "vocabulary",
+      "meaning": "adverbial particle"
+    },
+    {
+      "hanzi": "別急",
+      "pinyin": "biéjí",
+      "type": "chunk",
+      "meaning": "No need to hurry. Take your time."
+    },
+    {
+      "hanzi": "東南邊",
+      "pinyin": "dōngnánbiān",
+      "type": "chunk",
+      "meaning": "the southeast side of"
+    },
+    {
+      "hanzi": "悠遊卡",
+      "pinyin": "yōuyóukǎ",
+      "type": "chunk",
+      "meaning": "EasyCard (MRT pass)"
+    }
+  ],
+  "當代中文B2-L3": [
+    {
+      "hanzi": "進步",
+      "pinyin": "jìnbù",
+      "type": "vocabulary",
+      "meaning": "to make improvement, to progress"
+    },
+    {
+      "hanzi": "早",
+      "pinyin": "zǎo",
+      "type": "vocabulary",
+      "meaning": "early"
+    },
+    {
+      "hanzi": "考試",
+      "pinyin": "kǎoshì",
+      "type": "vocabulary",
+      "meaning": "a test, examination"
+    },
+    {
+      "hanzi": "準備",
+      "pinyin": "zhǔnbèi",
+      "type": "vocabulary",
+      "meaning": "to prepare, to get ready"
+    },
+    {
+      "hanzi": "考",
+      "pinyin": "kǎo",
+      "type": "vocabulary",
+      "meaning": "to take a test"
+    },
+    {
+      "hanzi": "聽寫",
+      "pinyin": "tīngxiě",
+      "type": "vocabulary",
+      "meaning": "dictation"
+    },
+    {
+      "hanzi": "容易",
+      "pinyin": "róngyì",
+      "type": "vocabulary",
+      "meaning": "easy"
+    },
+    {
+      "hanzi": "小學",
+      "pinyin": "xiǎoxué",
+      "type": "vocabulary",
+      "meaning": "elementary school"
+    },
+    {
+      "hanzi": "漢字",
+      "pinyin": "hànzì",
+      "type": "vocabulary",
+      "meaning": "Chinese characters"
+    },
+    {
+      "hanzi": "高中",
+      "pinyin": "gāozhōng",
+      "type": "vocabulary",
+      "meaning": "senior high school"
+    },
+    {
+      "hanzi": "過",
+      "pinyin": "guò",
+      "type": "vocabulary",
+      "meaning": "a particle indicating experience"
+    },
+    {
+      "hanzi": "才",
+      "pinyin": "cái",
+      "type": "vocabulary",
+      "meaning": "just, only"
+    },
+    {
+      "hanzi": "說話",
+      "pinyin": "shuōhuà",
+      "type": "vocabulary",
+      "meaning": "to speak"
+    },
+    {
+      "hanzi": "不夠",
+      "pinyin": "búgòu",
+      "type": "vocabulary",
+      "meaning": "not quite, not…enough"
+    },
+    {
+      "hanzi": "流利",
+      "pinyin": "liúlì",
+      "type": "vocabulary",
+      "meaning": "fluent"
+    },
+    {
+      "hanzi": "雖然",
+      "pinyin": "suīrán",
+      "type": "vocabulary",
+      "meaning": "although"
+    },
+    {
+      "hanzi": "環境",
+      "pinyin": "huánjìng",
+      "type": "vocabulary",
+      "meaning": "environment, surroundings"
+    },
+    {
+      "hanzi": "同意",
+      "pinyin": "tóngyì",
+      "type": "vocabulary",
+      "meaning": "to agree with"
+    },
+    {
+      "hanzi": "報紙",
+      "pinyin": "bàozhǐ",
+      "type": "vocabulary",
+      "meaning": "newspapers"
+    },
+    {
+      "hanzi": "麵包",
+      "pinyin": "miànbāo",
+      "type": "vocabulary",
+      "meaning": "bread"
+    },
+    {
+      "hanzi": "演講",
+      "pinyin": "yǎnjiǎng",
+      "type": "vocabulary",
+      "meaning": "a speech, a public lecture"
+    },
+    {
+      "hanzi": "噢",
+      "pinyin": "ō",
+      "type": "vocabulary",
+      "meaning": "Oh"
+    },
+    {
+      "hanzi": "選",
+      "pinyin": "xuǎn",
+      "type": "vocabulary",
+      "meaning": "to select"
+    },
+    {
+      "hanzi": "作業",
+      "pinyin": "zuòyè",
+      "type": "vocabulary",
+      "meaning": "homework, assignment"
+    },
+    {
+      "hanzi": "練習",
+      "pinyin": "liànxí",
+      "type": "vocabulary",
+      "meaning": "to practice"
+    },
+    {
+      "hanzi": "半夜",
+      "pinyin": "bànyè",
+      "type": "vocabulary",
+      "meaning": "middle of the night, late at night"
+    },
+    {
+      "hanzi": "高興",
+      "pinyin": "gāoxìng",
+      "type": "vocabulary",
+      "meaning": "glad, pleased"
+    },
+    {
+      "hanzi": "平常",
+      "pinyin": "píngcháng",
+      "type": "vocabulary",
+      "meaning": "usually"
+    },
+    {
+      "hanzi": "爬山",
+      "pinyin": "páshān",
+      "type": "vocabulary",
+      "meaning": "to go hiking"
+    },
+    {
+      "hanzi": "認識",
+      "pinyin": "rènshi",
+      "type": "vocabulary",
+      "meaning": "to get to know someone"
+    },
+    {
+      "hanzi": "聊天",
+      "pinyin": "liáotiān",
+      "type": "vocabulary",
+      "meaning": "to have a chat"
+    },
+    {
+      "hanzi": "文化",
+      "pinyin": "wénhuà",
+      "type": "vocabulary",
+      "meaning": "culture"
+    },
+    {
+      "hanzi": "廣告",
+      "pinyin": "guǎnggào",
+      "type": "vocabulary",
+      "meaning": "advertisement, commercial"
+    },
+    {
+      "hanzi": "位",
+      "pinyin": "wèi",
+      "type": "vocabulary",
+      "meaning": "measure word for people (polite form)"
+    },
+    {
+      "hanzi": "了解",
+      "pinyin": "liǎojiě",
+      "type": "vocabulary",
+      "meaning": "to understand"
+    },
+    {
+      "hanzi": "生活",
+      "pinyin": "shēnghuó",
+      "type": "vocabulary",
+      "meaning": "life"
+    },
+    {
+      "hanzi": "活動中心",
+      "pinyin": "huódòngzhōngxīn",
+      "type": "chunk",
+      "meaning": "activity center"
+    },
+    {
+      "hanzi": "想起來",
+      "pinyin": "xiǎngqǐlái",
+      "type": "chunk",
+      "meaning": "to have remembered"
+    },
+    {
+      "hanzi": "外國人",
+      "pinyin": "wàiguórén",
+      "type": "chunk",
+      "meaning": "foreigner"
+    }
+  ],
+  "當代中文B2-L4": [
+    {
+      "hanzi": "打工",
+      "pinyin": "dǎgōng",
+      "type": "vocabulary",
+      "meaning": "to work part-time"
+    },
+    {
+      "hanzi": "主任",
+      "pinyin": "zhǔrèn",
+      "type": "vocabulary",
+      "meaning": "director"
+    },
+    {
+      "hanzi": "介紹",
+      "pinyin": "jièshào",
+      "type": "vocabulary",
+      "meaning": "to introduce"
+    },
+    {
+      "hanzi": "歲",
+      "pinyin": "suì",
+      "type": "vocabulary",
+      "meaning": "years of age"
+    },
+    {
+      "hanzi": "語言學",
+      "pinyin": "yǔyánxué",
+      "type": "vocabulary",
+      "meaning": "linguistics"
+    },
+    {
+      "hanzi": "經驗",
+      "pinyin": "jīngyàn",
+      "type": "vocabulary",
+      "meaning": "experience"
+    },
+    {
+      "hanzi": "談",
+      "pinyin": "tán",
+      "type": "vocabulary",
+      "meaning": "to talk over, to talk about, to discuss"
+    },
+    {
+      "hanzi": "當",
+      "pinyin": "dāng",
+      "type": "vocabulary",
+      "meaning": "to serve as"
+    },
+    {
+      "hanzi": "助教",
+      "pinyin": "zhùjiào",
+      "type": "vocabulary",
+      "meaning": "teaching assistant"
+    },
+    {
+      "hanzi": "上午",
+      "pinyin": "shàngwǔ",
+      "type": "vocabulary",
+      "meaning": "morning"
+    },
+    {
+      "hanzi": "除了",
+      "pinyin": "chúle",
+      "type": "vocabulary",
+      "meaning": "except for, other than"
+    },
+    {
+      "hanzi": "年級",
+      "pinyin": "niánjí",
+      "type": "vocabulary",
+      "meaning": "grade (year in school)"
+    },
+    {
+      "hanzi": "暑假",
+      "pinyin": "shǔjià",
+      "type": "vocabulary",
+      "meaning": "summer vacation"
+    },
+    {
+      "hanzi": "請教",
+      "pinyin": "qǐngjiào",
+      "type": "vocabulary",
+      "meaning": "to ask, to inquire (polite form)"
+    },
+    {
+      "hanzi": "貴",
+      "pinyin": "guì",
+      "type": "vocabulary",
+      "meaning": "your (honorable)"
+    },
+    {
+      "hanzi": "薪水",
+      "pinyin": "xīnshuǐ",
+      "type": "vocabulary",
+      "meaning": "pay"
+    },
+    {
+      "hanzi": "算",
+      "pinyin": "suàn",
+      "type": "vocabulary",
+      "meaning": "to calculate"
+    },
+    {
+      "hanzi": "按照",
+      "pinyin": "ànzhào",
+      "type": "vocabulary",
+      "meaning": "based on, in accordance with"
+    },
+    {
+      "hanzi": "教授",
+      "pinyin": "jiàoshòu",
+      "type": "vocabulary",
+      "meaning": "professor"
+    },
+    {
+      "hanzi": "鐘點費",
+      "pinyin": "zhōngdiǎnfèi",
+      "type": "vocabulary",
+      "meaning": "hourly pay"
+    },
+    {
+      "hanzi": "份",
+      "pinyin": "fèn",
+      "type": "vocabulary",
+      "meaning": "measure word for job"
+    },
+    {
+      "hanzi": "法律",
+      "pinyin": "fǎlǜ",
+      "type": "vocabulary",
+      "meaning": "law"
+    },
+    {
+      "hanzi": "夠",
+      "pinyin": "gòu",
+      "type": "vocabulary",
+      "meaning": "enough"
+    },
+    {
+      "hanzi": "履歷表",
+      "pinyin": "lǚlìbiǎo",
+      "type": "vocabulary",
+      "meaning": "resume"
+    },
+    {
+      "hanzi": "面談",
+      "pinyin": "miàntán",
+      "type": "vocabulary",
+      "meaning": "to have an interview, interview"
+    },
+    {
+      "hanzi": "華僑",
+      "pinyin": "Huáqiáo",
+      "type": "vocabulary",
+      "meaning": "overseas Chinese"
+    },
+    {
+      "hanzi": "辦公室",
+      "pinyin": "bàngōngshì",
+      "type": "vocabulary",
+      "meaning": "office"
+    },
+    {
+      "hanzi": "談話",
+      "pinyin": "tánhuà",
+      "type": "vocabulary",
+      "meaning": "to talk"
+    },
+    {
+      "hanzi": "情形",
+      "pinyin": "qíngxíng",
+      "type": "vocabulary",
+      "meaning": "situation"
+    },
+    {
+      "hanzi": "適合",
+      "pinyin": "shìhé",
+      "type": "vocabulary",
+      "meaning": "suitable for"
+    },
+    {
+      "hanzi": "說明",
+      "pinyin": "shuōmíng",
+      "type": "vocabulary",
+      "meaning": "to explain"
+    },
+    {
+      "hanzi": "然後",
+      "pinyin": "ránhòu",
+      "type": "vocabulary",
+      "meaning": "afterwards, and then"
+    },
+    {
+      "hanzi": "月底",
+      "pinyin": "yuèdǐ",
+      "type": "vocabulary",
+      "meaning": "the end of a month"
+    },
+    {
+      "hanzi": "發",
+      "pinyin": "fā",
+      "type": "vocabulary",
+      "meaning": "to pay (wages)"
+    },
+    {
+      "hanzi": "馬上",
+      "pinyin": "mǎshàng",
+      "type": "vocabulary",
+      "meaning": "immediately"
+    },
+    {
+      "hanzi": "答應",
+      "pinyin": "dāyìng",
+      "type": "vocabulary",
+      "meaning": "to accept"
+    },
+    {
+      "hanzi": "順利",
+      "pinyin": "shùnlì",
+      "type": "vocabulary",
+      "meaning": "to go, to proceed, smoothly"
+    },
+    {
+      "hanzi": "沒想到",
+      "pinyin": "méixiǎngdào",
+      "type": "chunk",
+      "meaning": "unexpectedly, didn't expect"
+    }
+  ],
+  "當代中文B2-L5": [
+    {
+      "hanzi": "喜酒",
+      "pinyin": "xǐjiǔ",
+      "type": "vocabulary",
+      "meaning": "wedding banquet, wedding reception"
+    },
+    {
+      "hanzi": "恭喜",
+      "pinyin": "gōngxǐ",
+      "type": "vocabulary",
+      "meaning": "to congratulate"
+    },
+    {
+      "hanzi": "新娘",
+      "pinyin": "xīnniáng",
+      "type": "vocabulary",
+      "meaning": "bride"
+    },
+    {
+      "hanzi": "參加",
+      "pinyin": "cānjiā",
+      "type": "vocabulary",
+      "meaning": "to attend"
+    },
+    {
+      "hanzi": "婚禮",
+      "pinyin": "hūnlǐ",
+      "type": "vocabulary",
+      "meaning": "wedding ceremony"
+    },
+    {
+      "hanzi": "西裝",
+      "pinyin": "xīzhuāng",
+      "type": "vocabulary",
+      "meaning": "a (western) suit"
+    },
+    {
+      "hanzi": "正式",
+      "pinyin": "zhèngshì",
+      "type": "vocabulary",
+      "meaning": "formal"
+    },
+    {
+      "hanzi": "客人",
+      "pinyin": "kèrén",
+      "type": "vocabulary",
+      "meaning": "guest"
+    },
+    {
+      "hanzi": "手",
+      "pinyin": "shǒu",
+      "type": "vocabulary",
+      "meaning": "hand"
+    },
+    {
+      "hanzi": "照相機",
+      "pinyin": "zhàoxiàngjī",
+      "type": "vocabulary",
+      "meaning": "camera"
+    },
+    {
+      "hanzi": "新郎",
+      "pinyin": "xīnláng",
+      "type": "vocabulary",
+      "meaning": "bridegroom"
+    },
+    {
+      "hanzi": "站",
+      "pinyin": "zhàn",
+      "type": "vocabulary",
+      "meaning": "to stand"
+    },
+    {
+      "hanzi": "白",
+      "pinyin": "bái",
+      "type": "vocabulary",
+      "meaning": "white"
+    },
+    {
+      "hanzi": "帥",
+      "pinyin": "shuài",
+      "type": "vocabulary",
+      "meaning": "handsome, good looking (of men)"
+    },
+    {
+      "hanzi": "禮服",
+      "pinyin": "lǐfú",
+      "type": "vocabulary",
+      "meaning": "formal attire"
+    },
+    {
+      "hanzi": "座位",
+      "pinyin": "zuòwèi",
+      "type": "vocabulary",
+      "meaning": "seat"
+    },
+    {
+      "hanzi": "結婚",
+      "pinyin": "jiéhūn",
+      "type": "vocabulary",
+      "meaning": "to get married to"
+    },
+    {
+      "hanzi": "日子",
+      "pinyin": "rìzi",
+      "type": "vocabulary",
+      "meaning": "day"
+    },
+    {
+      "hanzi": "親戚",
+      "pinyin": "qīnqī",
+      "type": "vocabulary",
+      "meaning": "relatives"
+    },
+    {
+      "hanzi": "熱鬧",
+      "pinyin": "rènào",
+      "type": "vocabulary",
+      "meaning": "to be boisterous, lively"
+    },
+    {
+      "hanzi": "慶祝",
+      "pinyin": "qìngzhù",
+      "type": "vocabulary",
+      "meaning": "to celebrate"
+    },
+    {
+      "hanzi": "件",
+      "pinyin": "jiàn",
+      "type": "vocabulary",
+      "meaning": "measure word for clothing"
+    },
+    {
+      "hanzi": "喜事",
+      "pinyin": "xǐshì",
+      "type": "vocabulary",
+      "meaning": "an auspicious occasion, such as a wedding"
+    },
+    {
+      "hanzi": "請客",
+      "pinyin": "qǐngkè",
+      "type": "vocabulary",
+      "meaning": "to host a banquet, treat somebody to a meal"
+    },
+    {
+      "hanzi": "紅包",
+      "pinyin": "hóngbāo",
+      "type": "vocabulary",
+      "meaning": "red envelope with cash gift"
+    },
+    {
+      "hanzi": "送",
+      "pinyin": "sòng",
+      "type": "vocabulary",
+      "meaning": "to give a gift, to send off, to see off"
+    },
+    {
+      "hanzi": "新人",
+      "pinyin": "xīnrén",
+      "type": "vocabulary",
+      "meaning": "newlyweds (used only at a wedding)"
+    },
+    {
+      "hanzi": "喜宴",
+      "pinyin": "xǐyàn",
+      "type": "vocabulary",
+      "meaning": "wedding banquet, wedding reception"
+    },
+    {
+      "hanzi": "敬酒",
+      "pinyin": "jìngjiǔ",
+      "type": "vocabulary",
+      "meaning": "to make a toast (alcoholic drinks)"
+    },
+    {
+      "hanzi": "大人",
+      "pinyin": "dàrén",
+      "type": "vocabulary",
+      "meaning": "adult"
+    },
+    {
+      "hanzi": "小孩",
+      "pinyin": "xiǎohái",
+      "type": "vocabulary",
+      "meaning": "child, children"
+    },
+    {
+      "hanzi": "不得了",
+      "pinyin": "bùdéliǎo",
+      "type": "vocabulary",
+      "meaning": "very; extremely; indicates severity"
+    },
+    {
+      "hanzi": "另外",
+      "pinyin": "lìngwài",
+      "type": "vocabulary",
+      "meaning": "another"
+    },
+    {
+      "hanzi": "糖",
+      "pinyin": "táng",
+      "type": "vocabulary",
+      "meaning": "candies"
+    },
+    {
+      "hanzi": "離開",
+      "pinyin": "líkāi",
+      "type": "vocabulary",
+      "meaning": "to depart, to leave"
+    },
+    {
+      "hanzi": "句",
+      "pinyin": "jù",
+      "type": "vocabulary",
+      "meaning": "measure word for utterances"
+    },
+    {
+      "hanzi": "祝福",
+      "pinyin": "zhùfú",
+      "type": "vocabulary",
+      "meaning": "to give blessings to"
+    },
+    {
+      "hanzi": "話",
+      "pinyin": "huà",
+      "type": "vocabulary",
+      "meaning": "utterance, word"
+    },
+    {
+      "hanzi": "看起來",
+      "pinyin": "kànqǐlái",
+      "type": "chunk",
+      "meaning": "to look, it appears to me…"
+    },
+    {
+      "hanzi": "一會兒",
+      "pinyin": "yìhuǐr",
+      "type": "chunk",
+      "meaning": "in a moment"
+    },
+    {
+      "hanzi": "有說有笑",
+      "pinyin": "yǒushuōyǒuxiào",
+      "type": "chunk",
+      "meaning": "laughing and joking"
+    },
+    {
+      "hanzi": "有吃有喝",
+      "pinyin": "yǒuchīyǒuhē",
+      "type": "chunk",
+      "meaning": "an availability of food and drink"
+    },
+    {
+      "hanzi": "百年好合",
+      "pinyin": "bǎiniánhǎohé",
+      "type": "chunk",
+      "meaning": "century-long matrimony, i.e., to have a long happy marriage"
+    },
+    {
+      "hanzi": "早生貴子",
+      "pinyin": "zǎoshēngguìzǐ",
+      "type": "chunk",
+      "meaning": "May you soon bear a child! (a traditional exhortation given to newly-weds)"
+    }
+  ],
+  "當代中文B2-L6": [
+    {
+      "hanzi": "搬",
+      "pinyin": "bān",
+      "type": "vocabulary",
+      "meaning": "to move to"
+    },
+    {
+      "hanzi": "河邊",
+      "pinyin": "hébiān",
+      "type": "vocabulary",
+      "meaning": "riverside"
+    },
+    {
+      "hanzi": "公園",
+      "pinyin": "gōngyuán",
+      "type": "vocabulary",
+      "meaning": "park"
+    },
+    {
+      "hanzi": "腳踏車",
+      "pinyin": "jiǎotàchē",
+      "type": "vocabulary",
+      "meaning": "bicycle"
+    },
+    {
+      "hanzi": "正在",
+      "pinyin": "zhèngzài",
+      "type": "vocabulary",
+      "meaning": "right in the middle of, currently engaged in"
+    },
+    {
+      "hanzi": "網站",
+      "pinyin": "wǎngzhàn",
+      "type": "vocabulary",
+      "meaning": "website"
+    },
+    {
+      "hanzi": "資料",
+      "pinyin": "zīliào",
+      "type": "vocabulary",
+      "meaning": "information"
+    },
+    {
+      "hanzi": "搬家",
+      "pinyin": "bānjiā",
+      "type": "vocabulary",
+      "meaning": "to move (home)"
+    },
+    {
+      "hanzi": "近",
+      "pinyin": "jìn",
+      "type": "vocabulary",
+      "meaning": "near, close by"
+    },
+    {
+      "hanzi": "合約",
+      "pinyin": "héyuē",
+      "type": "vocabulary",
+      "meaning": "contract, agreement"
+    },
+    {
+      "hanzi": "到期",
+      "pinyin": "dàoqí",
+      "type": "vocabulary",
+      "meaning": "to expire"
+    },
+    {
+      "hanzi": "還好",
+      "pinyin": "háihǎo",
+      "type": "vocabulary",
+      "meaning": "fortunately"
+    },
+    {
+      "hanzi": "光線",
+      "pinyin": "guāngxiàn",
+      "type": "vocabulary",
+      "meaning": "natural lighting"
+    },
+    {
+      "hanzi": "重要",
+      "pinyin": "zhòngyào",
+      "type": "vocabulary",
+      "meaning": "important"
+    },
+    {
+      "hanzi": "如果",
+      "pinyin": "rúguǒ",
+      "type": "vocabulary",
+      "meaning": "if"
+    },
+    {
+      "hanzi": "別的",
+      "pinyin": "biéde",
+      "type": "vocabulary",
+      "meaning": "other"
+    },
+    {
+      "hanzi": "合適",
+      "pinyin": "héshì",
+      "type": "vocabulary",
+      "meaning": "suitable"
+    },
+    {
+      "hanzi": "少",
+      "pinyin": "shǎo",
+      "type": "vocabulary",
+      "meaning": "to lack"
+    },
+    {
+      "hanzi": "可惜",
+      "pinyin": "kěxí",
+      "type": "vocabulary",
+      "meaning": "to be a shame, a pity"
+    },
+    {
+      "hanzi": "放",
+      "pinyin": "fàng",
+      "type": "vocabulary",
+      "meaning": "to store, to leave at a place"
+    },
+    {
+      "hanzi": "兩邊",
+      "pinyin": "liǎngbiān",
+      "type": "vocabulary",
+      "meaning": "both places"
+    },
+    {
+      "hanzi": "願意",
+      "pinyin": "yuànyì",
+      "type": "vocabulary",
+      "meaning": "to be willing to"
+    },
+    {
+      "hanzi": "開",
+      "pinyin": "kāi",
+      "type": "vocabulary",
+      "meaning": "to drive"
+    },
+    {
+      "hanzi": "存",
+      "pinyin": "cún",
+      "type": "vocabulary",
+      "meaning": "to save"
+    },
+    {
+      "hanzi": "隨身碟",
+      "pinyin": "suíshēndié",
+      "type": "vocabulary",
+      "meaning": "flash drive"
+    },
+    {
+      "hanzi": "相當",
+      "pinyin": "xiāngdāng",
+      "type": "vocabulary",
+      "meaning": "fairly"
+    },
+    {
+      "hanzi": "自行車",
+      "pinyin": "zìxíngchē",
+      "type": "vocabulary",
+      "meaning": "bicycle"
+    },
+    {
+      "hanzi": "床",
+      "pinyin": "chuáng",
+      "type": "vocabulary",
+      "meaning": "bed"
+    },
+    {
+      "hanzi": "桌子",
+      "pinyin": "zhuōzi",
+      "type": "vocabulary",
+      "meaning": "desk, table"
+    },
+    {
+      "hanzi": "椅子",
+      "pinyin": "yǐzi",
+      "type": "vocabulary",
+      "meaning": "chair"
+    },
+    {
+      "hanzi": "家具",
+      "pinyin": "jiājù",
+      "type": "vocabulary",
+      "meaning": "furniture"
+    },
+    {
+      "hanzi": "而且",
+      "pinyin": "érqiě",
+      "type": "vocabulary",
+      "meaning": "also"
+    },
+    {
+      "hanzi": "吵",
+      "pinyin": "chǎo",
+      "type": "vocabulary",
+      "meaning": "noisy"
+    },
+    {
+      "hanzi": "生活費",
+      "pinyin": "shēnghuófèi",
+      "type": "vocabulary",
+      "meaning": "living expenses"
+    },
+    {
+      "hanzi": "低",
+      "pinyin": "dī",
+      "type": "vocabulary",
+      "meaning": "low"
+    },
+    {
+      "hanzi": "留",
+      "pinyin": "liú",
+      "type": "vocabulary",
+      "meaning": "to stay, to leave behind"
+    },
+    {
+      "hanzi": "長",
+      "pinyin": "cháng",
+      "type": "vocabulary",
+      "meaning": "long"
+    },
+    {
+      "hanzi": "討論",
+      "pinyin": "tǎolùn",
+      "type": "vocabulary",
+      "meaning": "to have a discussion over, to go over with"
+    },
+    {
+      "hanzi": "社團",
+      "pinyin": "shètuán",
+      "type": "vocabulary",
+      "meaning": "club, association"
+    },
+    {
+      "hanzi": "失望",
+      "pinyin": "shīwàng",
+      "type": "vocabulary",
+      "meaning": "to be disappointed"
+    },
+    {
+      "hanzi": "放心",
+      "pinyin": "fàngxīn",
+      "type": "vocabulary",
+      "meaning": "not to worry, to rest assured"
+    },
+    {
+      "hanzi": "用",
+      "pinyin": "yòng",
+      "type": "vocabulary",
+      "meaning": "to use"
+    },
+    {
+      "hanzi": "什麼樣",
+      "pinyin": "shénmeyàng",
+      "type": "chunk",
+      "meaning": "what kind of"
+    },
+    {
+      "hanzi": "慢慢來",
+      "pinyin": "mànmànlái",
+      "type": "chunk",
+      "meaning": "take your time"
+    },
+    {
+      "hanzi": "不急",
+      "pinyin": "bùjí",
+      "type": "chunk",
+      "meaning": "don't rush, no hurry"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# 機密金鑰與本機設定（雙重保險）
+*mandarin-vocab-app-*.json
+.streamlit/
+
+# 個人筆記、說明書與本機測試紀錄
+指令.md
+說明書.docx
+激活streamlit.txt
+PRD.md
+SYSTEM_PROMPT.md
+data_logs/
+__pycache__/
+
+# 舊版 pygame 與輔助腳本（雲端網頁不需要）
+assets/
+fonts/
+data/vocabulary_database.py
+download_all_vocab.py
+main.py
+slice_audio.py
+Untitled-1.ipynb
+vocab_data.json
+*.code-workspace
+.vscode/
+*.docx
