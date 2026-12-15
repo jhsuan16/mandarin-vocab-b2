@@ -268,7 +268,7 @@ def render_instant_audio_button(audio_path: Path, question_uid: str) -> None:
     mime_type = "audio/wav" if audio_path.suffix.lower() == ".wav" else "audio/mpeg"
     components.html(
         f"""
-        <div style="margin: 0; padding: 0;">
+        <style>html,body{{margin:0;padding:0;overflow:hidden;}}*{{box-sizing:border-box;}}</style><div style="margin: 0; padding: 0;">
             <audio id="q-audio" autoplay playsinline>
                 <source src="data:{mime_type};base64,{b64_audio}" type="{mime_type}">
             </audio>
