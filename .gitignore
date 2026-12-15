@@ -1,6 +1,6 @@
 # 機密金鑰與本機設定（雙重保險）
 *mandarin-vocab-app-*.json
-.streamlit/
+.streamlit/secrets.toml
 
 # 個人筆記、說明書與本機測試紀錄
 指令.md
