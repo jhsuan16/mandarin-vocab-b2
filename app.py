@@ -105,6 +105,9 @@ def append_row_to_gsheet(row_values: list) -> tuple[bool, str]:
         has_secrets = False
 
     if not has_secrets:
+        msg = "未偵測到完整 Secrets 設定（gcp_service_account 或 gsheet_url 缺失）"
+        st.warning(msg)
+        print(msg)
         return (
             False,
             "本機測試模式：紀錄已存於本機 CSV（部署至雲端並設定金鑰後將自動同步 Google 試算表）",
@@ -130,9 +133,13 @@ def append_row_to_gsheet(row_values: list) -> tuple[bool, str]:
             )
 
         sheet.append_row(row_values, value_input_option="USER_ENTERED")
+        st.success("已自動同步至 Google 試算表 (Synced to Google Sheets)")
         return True, "已自動同步至 Google 試算表 (Synced to Google Sheets)"
     except Exception as exc:
-        return False, f"Google 試算表寫入失敗：{exc}"
+        err_msg = f"Google 試算表寫入失敗：{exc}"
+        st.error(err_msg)
+        print(err_msg)
+        return False, err_msg
 
 
 def save_round_metrics(
@@ -988,6 +995,7 @@ elif selected_module.startswith("聽音選字"):
                 is_correct = is_answered and (selected_opt == target_hanzi)
 
                 with st.container(border=True):
+                    
                     prompt_col, replay_col = st.columns(
                         [2.4, 1.4], vertical_alignment="center"
                     )
